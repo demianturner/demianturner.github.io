@@ -1,10 +1,10 @@
 ---
 layout: minknote-docs
-title: "Use iCloud with MinkNote"
+title: "Using iCloud"
 category: understanding-minknote
 category_label: "Understanding MinkNote"
 nav_order: 50
-permalink: /apps/minknote/docs/understanding-minknote/use-icloud-with-minknote/
+permalink: /apps/minknote/docs/understanding-minknote/using-icloud/
 uuid: 7F608E48-4ABF-4BEB-92E4-8A54DF4209A7
 generated: true
 ---
@@ -56,7 +56,7 @@ A project may appear before all its notes and images have downloaded. More items
 
 On Mac, MinkNote waits for a cloud note’s current contents before letting you edit it. A loading indicator doesn’t mean the whole project has finished syncing.
 
-After saving on your Mac, allow time for iCloud to upload your changes before opening the note on another device. If a note changes elsewhere while you have unsaved edits on Mac, MinkNote lets you review the change. See [Changes made outside MinkNote](/apps/minknote/docs/understanding-minknote/changes-made-outside-minknote/).
+After saving on your Mac, allow time for iCloud to upload your changes before opening the note on another device. If a note changes elsewhere while you have unsaved edits on Mac, MinkNote lets you review the change. See [Changes made outside MinkNote](/apps/minknote/docs/understanding-minknote/handling-external-changes/).
 
 ## If a project or note hasn’t appeared
 

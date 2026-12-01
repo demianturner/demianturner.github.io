@@ -39,6 +39,6 @@ The guides below cover the essentials:
 * [3. Finding Your Way Around](/apps/minknote/docs/finding-your-way-around/)
 * [4. Moving Notes and Images](/apps/minknote/docs/moving-notes-and-images/)
 * [5. Customising the App](/apps/minknote/docs/customising-the-app/)
-* [Use iCloud with MinkNote](/apps/minknote/docs/understanding-minknote/use-icloud-with-minknote/)
+* [Use iCloud with MinkNote](/apps/minknote/docs/understanding-minknote/using-icloud/)
 
 Once you're comfortable with the app, you can hide this journal from *Settings*.

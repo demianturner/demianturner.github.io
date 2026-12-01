@@ -71,7 +71,7 @@ Reddit videos now play inline in your notes:
 1. Add one with a simple shortcode, just like embedded YouTube videos
 2. Videos autoplay muted, so they won't interrupt you
 
-See the [full documentation](https://muse23.com/apps/minknote/docs/editing-and-formatting/embedding-youtube-and-reddit-videos/).
+See the [full documentation](https://muse23.com/apps/minknote/docs/editing-and-formatting/embedding-videos/).
 
 ![](/apps/minknote/blog/images/reddit-video-preview.png)
 

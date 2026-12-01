@@ -1,10 +1,10 @@
 ---
 layout: minknote-docs
-title: "Embedding YouTube and Reddit videos"
+title: "Embedding Videos"
 category: editing-and-formatting
 category_label: "Editing and Formatting"
 nav_order: 50
-permalink: /apps/minknote/docs/editing-and-formatting/embedding-youtube-and-reddit-videos/
+permalink: /apps/minknote/docs/editing-and-formatting/embedding-videos/
 uuid: 55BDC801-5C6E-46E0-A94D-703B7900B8CA
 generated: true
 ---
@@ -43,7 +43,7 @@ In WYSIWYG mode, MinkNote loads the video in the note with the standard video co
 
 ## Autoplay Reddit videos
 
-Reddit videos do not autoplay by default. To change this, open **Settings > Appearance > Display Options** and turn on **Autoplay Reddit videos**. Autoplayed videos start muted. Use the video controls to turn on sound.
+Reddit videos autoplay by default and start muted. Use the video controls to turn on sound. To disable autoplay, open **Settings > Appearance > Display Options** and turn off **Autoplay Reddit videos**.
 
 ## If you only see the shortcode
 

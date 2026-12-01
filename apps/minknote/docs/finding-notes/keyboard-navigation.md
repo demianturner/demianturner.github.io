@@ -1,10 +1,10 @@
 ---
 layout: minknote-docs
-title: "Navigating the App by Keyboard"
+title: "Keyboard Navigation"
 category: finding-notes
 category_label: "Finding Notes"
 nav_order: 50
-permalink: /apps/minknote/docs/finding-notes/navigating-the-app-by-keyboard/
+permalink: /apps/minknote/docs/finding-notes/keyboard-navigation/
 uuid: 6D898020-FF33-4993-A747-BBC7DD38FFD6
 generated: true
 ---

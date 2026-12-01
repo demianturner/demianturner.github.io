@@ -18,15 +18,15 @@ categories:
     pages:
       - title: "Customising Journal Icons"
         url: /apps/minknote/docs/customising-minknote/customising-journal-icons/
-      - title: "Setting Up a Minimal UI"
-        url: /apps/minknote/docs/customising-minknote/setting-up-a-minimal-ui/
+      - title: "Minimal Interface"
+        url: /apps/minknote/docs/customising-minknote/minimal-interface/
       - title: "Settings"
         url: /apps/minknote/docs/customising-minknote/settings/
   - id: editing-and-formatting
     label: "Editing and Formatting"
     pages:
-      - title: "Embedding YouTube and Reddit videos"
-        url: /apps/minknote/docs/editing-and-formatting/embedding-youtube-and-reddit-videos/
+      - title: "Embedding Videos"
+        url: /apps/minknote/docs/editing-and-formatting/embedding-videos/
       - title: "Formatting Text"
         url: /apps/minknote/docs/editing-and-formatting/formatting-text/
       - title: "Linking Notes"
@@ -38,15 +38,15 @@ categories:
     pages:
       - title: "Finding Your Notes"
         url: /apps/minknote/docs/finding-notes/finding-your-notes/
-      - title: "Navigating the App by Keyboard"
-        url: /apps/minknote/docs/finding-notes/navigating-the-app-by-keyboard/
+      - title: "Keyboard Navigation"
+        url: /apps/minknote/docs/finding-notes/keyboard-navigation/
   - id: importing-and-exporting
     label: "Importing and Exporting"
     pages:
       - title: "Exporting from Apple Notes"
         url: /apps/minknote/docs/importing-and-exporting/exporting-from-apple-notes/
-      - title: "Working with External Markdown Files"
-        url: /apps/minknote/docs/importing-and-exporting/working-with-external-markdown-files/
+      - title: "External Markdown Files"
+        url: /apps/minknote/docs/importing-and-exporting/external-markdown-files/
   - id: reference
     label: "Reference"
     pages:
@@ -57,17 +57,17 @@ categories:
   - id: understanding-minknote
     label: "Understanding MinkNote"
     pages:
-      - title: "Changes Made Outside MinkNote"
-        url: /apps/minknote/docs/understanding-minknote/changes-made-outside-minknote/
       - title: "Changing Projects"
         url: /apps/minknote/docs/understanding-minknote/changing-projects/
       - title: "Free and Pro Access"
         url: /apps/minknote/docs/understanding-minknote/free-and-pro-access/
+      - title: "Handling External Changes"
+        url: /apps/minknote/docs/understanding-minknote/handling-external-changes/
+      - title: "How MinkNote Is Organised"
+        url: /apps/minknote/docs/understanding-minknote/how-minknote-is-organised/
       - title: "Organising Your Thinking"
         url: /apps/minknote/docs/understanding-minknote/organising-your-thinking/
       - title: "Repairing Folders"
         url: /apps/minknote/docs/understanding-minknote/repairing-folders/
-      - title: "Understanding MinkNote Structure"
-        url: /apps/minknote/docs/understanding-minknote/understanding-minknote-structure/
-      - title: "Use iCloud with MinkNote"
-        url: /apps/minknote/docs/understanding-minknote/use-icloud-with-minknote/
+      - title: "Using iCloud"
+        url: /apps/minknote/docs/understanding-minknote/using-icloud/

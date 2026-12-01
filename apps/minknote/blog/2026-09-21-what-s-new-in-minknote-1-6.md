@@ -49,7 +49,7 @@ MinkNote treats these just as carefully as local changes. If an iCloud file is t
 
 This isn’t a new proprietary sync system. It’s still your files, your folders and iCloud doing the syncing. MinkNote 1.6 simply does a better job of responding to those files changing around it.
 
-The [Changes Made Outside MinkNote](/apps/minknote/docs/understanding-minknote/changes-made-outside-minknote/) guide covers how file watching works, including the choices MinkNote offers when a note changes on disk.
+The [Changes Made Outside MinkNote](/apps/minknote/docs/understanding-minknote/handling-external-changes/) guide covers how file watching works, including the choices MinkNote offers when a note changes on disk.
 
 ## **Folder Repair**
 

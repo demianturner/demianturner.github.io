@@ -1,10 +1,10 @@
 ---
 layout: minknote-docs
-title: "Setting Up a Minimal UI"
+title: "Minimal Interface"
 category: customising-minknote
 category_label: "Customising MinkNote"
 nav_order: 50
-permalink: /apps/minknote/docs/customising-minknote/setting-up-a-minimal-ui/
+permalink: /apps/minknote/docs/customising-minknote/minimal-interface/
 uuid: D918A390-78EA-48B5-907C-DB4A4637CB84
 generated: true
 ---

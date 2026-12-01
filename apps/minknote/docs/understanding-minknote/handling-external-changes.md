@@ -1,10 +1,10 @@
 ---
 layout: minknote-docs
-title: "Changes Made Outside MinkNote"
+title: "Handling External Changes"
 category: understanding-minknote
 category_label: "Understanding MinkNote"
 nav_order: 50
-permalink: /apps/minknote/docs/understanding-minknote/changes-made-outside-minknote/
+permalink: /apps/minknote/docs/understanding-minknote/handling-external-changes/
 uuid: 1237A315-6856-4D5A-8373-FF1A7905AF56
 generated: true
 ---

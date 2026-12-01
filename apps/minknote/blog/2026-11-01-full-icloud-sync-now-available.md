@@ -46,7 +46,7 @@ The aim is simple: **your notes go where you go, and you don't have to think abo
 
 ## Learn More
 
-The [Use iCloud with MinkNote](https://muse23.com/apps/minknote/docs/understanding-minknote/use-icloud-with-minknote/) guide covers what you need before you start, how to open projects on each device, and what to do if a note hasn't appeared yet.
+The [Use iCloud with MinkNote](https://muse23.com/apps/minknote/docs/understanding-minknote/using-icloud/) guide covers what you need before you start, how to open projects on each device, and what to do if a note hasn't appeared yet.
 
 ## Get MinkNote 1.10
 
