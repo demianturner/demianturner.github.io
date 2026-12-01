@@ -27,13 +27,13 @@ This keeps the mental model simple:
 
 ## Projects
 
-A project is simply a folder on your Mac.
+A project is simply a folder on your Mac or in iCloud.
 
 You can maintain multiple projects and switch between them at any time. Each project is just a view of the files and folders you choose to work with. It can contain unlimited journals, subfolders, notes, files, and media.
 
 MinkNote does not create a database or lock your content in any way. It reads and edits Markdown files only when you actively work on them. Other file types are left untouched.
 
-The default location is managed by macOS for convenience and security. You can also choose any folder on your system if you prefer full control over where your files live.
+On Mac, the default location is managed by macOS for convenience and security. You can also choose any folder on your system if you prefer full control over where your files live.
 
 Currently, MinkNote supports ​**one project open at a time**​.
 

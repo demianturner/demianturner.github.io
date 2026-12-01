@@ -10,7 +10,7 @@ generated: true
 ---
 ## What is a Project?
 
-A project is simply a folder on your Mac. Switch between projects at any time to work with different sets of notes. Each project maintains its own settings and selection state.
+A project is simply a folder on your Mac or in iCloud. Switch between projects at any time to work with different sets of notes. Each project maintains its own settings and selection state.
 
 ## How to Switch Projects
 

@@ -27,7 +27,7 @@ Choose how MinkNote works with your Markdown files, including:
 * Whether image attachment folders are visible
 * The file extension used for new notes
 
-Your notes remain ordinary files on your Mac regardless of these settings.
+Your notes remain ordinary files regardless of these settings.
 
 ## Make MinkNote Yours
 

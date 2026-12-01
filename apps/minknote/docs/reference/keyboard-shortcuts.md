@@ -8,6 +8,8 @@ permalink: /apps/minknote/docs/reference/keyboard-shortcuts/
 uuid: D2E292B9-D40A-4D2B-8610-E6A644D5E802
 generated: true
 ---
+Keyboard shortcuts are currently available on Mac only.
+
 * **File Menu:**
     * `⌘⇧N` - Create new journal
     * `⌘N` - Create new note

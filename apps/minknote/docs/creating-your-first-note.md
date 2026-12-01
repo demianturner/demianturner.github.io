@@ -16,7 +16,7 @@ After creating your first note (`⌘N`), use the toolbar (`⌘⇧Y`) to **format
 
 > A useful shortcut to remember is `⌘E`, which cycles through **Edit Modes**: *WYSIWYG* and *Markdown*.
 
-MinkNote is fully keyboard-optimised. See [Keyboard Shortcuts](/apps/minknote/docs/reference/keyboard-shortcuts/) for a full list.
+MinkNote for Mac is fully keyboard-optimised. See [Keyboard Shortcuts](/apps/minknote/docs/reference/keyboard-shortcuts/) for a full list.
 
 ## Adding Tags
 

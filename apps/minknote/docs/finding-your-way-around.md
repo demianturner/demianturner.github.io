@@ -22,7 +22,7 @@ Search works from the keyboard too. Use `↑` and `↓` to move through results 
 
 ## Navigate with the Keyboard
 
-You can move around MinkNote without reaching for the mouse:
+On Mac, you can move around MinkNote without reaching for the mouse:
 
 * `⌃⌥←` / `⌃⌥→` — Move between the sidebar, note list, and editor
 * `↑` / `↓` — Move through notes and search results

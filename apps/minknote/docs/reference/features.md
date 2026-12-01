@@ -28,7 +28,7 @@ generated: true
 ## Finding and navigating
 
 * **Search**: Search notes across a project, filter the current note list, or find text within a note on Mac.
-* **Keyboard navigation**: Use shortcuts to move between panes, find notes and perform common actions. Open the shortcuts panel with `⌘⇧K`.
+* **Keyboard navigation**: Use shortcuts to move between panes, find notes and perform common actions on Mac. Open the shortcuts panel with `⌘⇧K`.
 * **Layouts and windows**: Choose a one-, two- or three-pane Mac layout and open notes in separate windows.
 
 ## Projects and files

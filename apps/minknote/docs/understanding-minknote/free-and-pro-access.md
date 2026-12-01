@@ -74,6 +74,6 @@ It's managed separately from your own journals and doesn't count as an additiona
 
 ## Your files stay yours
 
-*Free* and *Pro* don't use different file formats or separate versions of your notes. Your content remains standard Markdown files in folders on your Mac.
+*Free* and *Pro* don't use different file formats or separate versions of your notes. Your content remains standard Markdown files in folders on your Mac or in iCloud.
 
 Upgrading to *Pro* doesn't migrate your files, and ending a *Pro* subscription doesn't move or delete them. It only changes which locations MinkNote can edit.

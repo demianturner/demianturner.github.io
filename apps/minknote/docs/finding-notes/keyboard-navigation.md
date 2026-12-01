@@ -10,6 +10,8 @@ generated: true
 ---
 > MinkNote treats navigation as part of writing, not separate from it.
 
+Keyboard navigation is currently available on Mac only.
+
 One of MinkNote's core design goals is simple: you should never have to reach for the mouse just to move around.
 
 From editing a note to switching notes to changing journals, it can all be done in seconds using the keyboard.

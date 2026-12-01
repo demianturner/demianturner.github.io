@@ -10,7 +10,7 @@ generated: true
 ---
 ## Images
 
-You can drag and drop images directly into a note from your Desktop or anywhere on your filesystem. Pasting images works as well.
+On Mac, you can drag and drop images directly into a note from your Desktop or anywhere on your filesystem. Pasting images works as well.
 
 Images appear inline in the editor and are stored automatically alongside the note in a folder generated for you. You don't need to manage image files manually.
 

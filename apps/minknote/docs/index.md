@@ -11,9 +11,9 @@ generated: true
 ![](/apps/minknote/docs/images/getting-started/mink-note-logo.png)
 
 
-Welcome to **MinkNote**, a Markdown notebook for macOS that stores your notes as plain text files you own.
+Welcome to **MinkNote**, a Markdown notebook for Mac, iPhone and iPad that stores your notes as plain text files you own.
 
-Keep your projects on your Mac, or use iCloud with Pro to open them on your other devices. MinkNote stores your notes as ordinary files, so they remain readable even without the app.
+Keep your projects on your Mac, or use iCloud with Pro to open them on your iPhone and iPad too. MinkNote stores your notes as ordinary files, so they remain readable even without the app.
 
 The *Getting Started* guide introduces the core features in just a few minutes. When you're ready, create your first journal and start writing.
 

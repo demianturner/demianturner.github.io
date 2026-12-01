@@ -17,7 +17,7 @@ Open **MinkNote → Settings** or press `⌘,` to get started.
 
 ## Project
 
-A MinkNote project is simply a folder on your Mac containing your journals, notes, and images.
+A MinkNote project is simply a folder containing your journals, notes, and images.
 
 ### Current Project
 
@@ -72,7 +72,7 @@ You can instead choose `.markdown` or `.txt` if that works better with other app
 
 Choose **System**, **Light**, or **Dark** appearance.
 
-**System** follows your Mac's current appearance automatically.
+**System** follows your device's current appearance automatically.
 ![](/apps/minknote/docs/images/customising-minknote/CleanShot_2026-09-29_at_12.46.18%402x.png)
 
 ### Text Size
@@ -128,7 +128,7 @@ The **Pro** section shows your current MinkNote Pro status and available purchas
 
 From here you can review pricing, check whether Pro is active, manage your subscription, or restore an existing purchase.
 ![](/apps/minknote/docs/images/customising-minknote/CleanShot_2026-09-29_at_12.48.23_2%402x.png)
-Your notes are not tied to MinkNote Pro. They remain Markdown files in your project folder that you can access directly from your Mac.
+Your notes are not tied to MinkNote Pro. They remain Markdown files in your project folder that you can access directly.
 
 ## Advanced
 
