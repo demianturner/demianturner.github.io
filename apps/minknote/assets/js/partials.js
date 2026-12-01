@@ -108,7 +108,7 @@
     '          <img src="' + R + 'images/mink-small.png" height="28" alt="MinkNote" style="width:auto;display:block;">',
     '          MinkNote',
     '        </a>',
-    '        <p class="footer-tagline">Privacy focused macOS Notes app.</p>',
+    '        <p class="footer-tagline">Privacy focused notes app for Mac, iPhone and iPad.</p>',
     '        <div class="footer-badges">',
     '          <a href="https://www.producthunt.com/products/minknote?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-minknote" class="footer-badge" target="_blank" rel="noopener noreferrer">',
     '            <img alt="MinkNote - Private Markdown notes and journal for Mac | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1192860&amp;theme=dark&amp;t=1789048448106">',
@@ -155,7 +155,7 @@
     '      </nav>',
     '    </div>',
     '    <div class="footer-bottom">',
-    '      <p class="footer-copy">&copy; 2026 MinkNote. Built natively for macOS.</p>',
+    '      <p class="footer-copy">&copy; 2026 MinkNote. Built natively for Mac, iPhone and iPad.</p>',
     '    </div>',
     '  </div>',
     '</footer>'

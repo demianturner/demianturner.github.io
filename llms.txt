@@ -14,7 +14,7 @@ Product documentation currently ships as HTML. Markdown page mirrors are not pub
 
 ## MinkNote
 
-- [MinkNote](https://muse23.com/apps/minknote/): local-first Markdown notes and journals for Mac
+- [MinkNote](https://muse23.com/apps/minknote/): local-first Markdown notes and journals for Mac, iPhone and iPad
 - [Docs](https://muse23.com/apps/minknote/docs/): user documentation, generated from a MinkNote journal
 - [Features](https://muse23.com/apps/minknote/features.html): product feature overview
 - [Pricing](https://muse23.com/apps/minknote/pricing.html): Free and Pro
