@@ -84,15 +84,67 @@
 
     </div><!-- /.container -->
 
-    <!-- App screenshot — sits on the same dark-beige panel as the Features grid -->
+    <!-- Device showcase — sits on the same dark-beige panel as the Features grid -->
     <div class="hero-screen-bg">
-      <div class="hero-img-wrap" data-aos="fade-up" data-aos-delay="360" data-aos-duration="900">
-        <img
-          src="images/hero.png"
-          alt="MinkNote running on macOS — three-column layout with journals sidebar, note list, and Markdown editor"
-          width="2464"
-          height="1952"
-        />
+
+      <div class="device-switch" role="tablist" aria-label="Choose a device" data-aos="fade-up" data-aos-delay="320" data-aos-duration="600">
+        <button type="button" class="device-tab is-active" role="tab" id="device-tab-mac" aria-controls="device-panel-mac" aria-selected="true">Mac</button>
+        <button type="button" class="device-tab" role="tab" id="device-tab-iphone" aria-controls="device-panel-iphone" aria-selected="false" tabindex="-1">iPhone</button>
+        <button type="button" class="device-tab" role="tab" id="device-tab-ipad" aria-controls="device-panel-ipad" aria-selected="false" tabindex="-1">iPad</button>
+      </div>
+
+      <div class="device-stage" data-aos="fade-up" data-aos-delay="360" data-aos-duration="900">
+
+        <div class="device-panel is-active" role="tabpanel" id="device-panel-mac" aria-labelledby="device-tab-mac">
+          <img
+            class="device-shot device-shot-mac"
+            src="images/devices/mac.webp"
+            alt="MinkNote on Mac — three-column layout with journals sidebar, note list, and editor"
+            width="2000"
+            height="1252"
+          />
+        </div>
+
+        <div class="device-panel" role="tabpanel" id="device-panel-iphone" aria-labelledby="device-tab-iphone">
+          <div class="device-fan">
+            <img
+              class="device-shot device-shot-phone device-shot-phone-left"
+              src="images/devices/iphone-journals.webp"
+              alt="MinkNote on iPhone — list of journals in dark mode"
+              width="600"
+              height="1307"
+              loading="lazy"
+            />
+            <img
+              class="device-shot device-shot-phone device-shot-phone-right"
+              src="images/devices/iphone-note-list.webp"
+              alt="MinkNote on iPhone — notes in a journal folder"
+              width="600"
+              height="1308"
+              loading="lazy"
+            />
+            <img
+              class="device-shot device-shot-phone device-shot-phone-centre"
+              src="images/devices/iphone-note-edit.webp"
+              alt="MinkNote on iPhone — editing a note with the formatting menu open"
+              width="660"
+              height="1329"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <div class="device-panel" role="tabpanel" id="device-panel-ipad" aria-labelledby="device-tab-ipad">
+          <img
+            class="device-shot device-shot-ipad"
+            src="images/devices/ipad.webp"
+            alt="MinkNote on iPad — sidebar, note list and note side by side"
+            width="1640"
+            height="1140"
+            loading="lazy"
+          />
+        </div>
+
       </div>
     </div>
 

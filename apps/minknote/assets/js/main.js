@@ -312,4 +312,40 @@
     });
   }());
 
+  /* ── Hero device switcher (Mac / iPhone / iPad) ── */
+  (function initDeviceSwitch() {
+    const tablist = document.querySelector('.device-switch');
+    if (!tablist) return;
+
+    const tabs = Array.from(tablist.querySelectorAll('.device-tab'));
+
+    function selectTab(selected, moveFocus) {
+      tabs.forEach(function (tab) {
+        const isSelected = tab === selected;
+        const panel = document.getElementById(tab.getAttribute('aria-controls'));
+        tab.classList.toggle('is-active', isSelected);
+        tab.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+        tab.tabIndex = isSelected ? 0 : -1;
+        if (panel) panel.classList.toggle('is-active', isSelected);
+      });
+      if (moveFocus) selected.focus();
+    }
+
+    tabs.forEach(function (tab, index) {
+      tab.addEventListener('click', function () {
+        selectTab(tab, false);
+      });
+      tab.addEventListener('keydown', function (event) {
+        let next = null;
+        if (event.key === 'ArrowRight') next = tabs[(index + 1) % tabs.length];
+        else if (event.key === 'ArrowLeft') next = tabs[(index - 1 + tabs.length) % tabs.length];
+        else if (event.key === 'Home') next = tabs[0];
+        else if (event.key === 'End') next = tabs[tabs.length - 1];
+        if (!next) return;
+        event.preventDefault();
+        selectTab(next, true);
+      });
+    });
+  }());
+
 })();
