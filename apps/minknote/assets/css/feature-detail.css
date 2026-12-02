@@ -44,9 +44,10 @@
 .fd-subtitle {
   font-size: var(--t-lg);
   color: var(--text-muted);
-  max-width: 540px;
+  max-width: 1112px;
   margin: 0 auto;
   line-height: 1.7;
+  text-wrap: balance;
 }
 
 /* ── Visual band (screenshot + nav arrows) ── */

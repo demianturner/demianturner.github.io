@@ -579,7 +579,7 @@ h3, h4 {
    FEATURE SPLIT SECTIONS
    ============================================================ */
 .feature-section {
-  padding: var(--s32) 0;
+  padding: var(--s16) 0;
 }
 
 .split {
@@ -1248,7 +1248,7 @@ details[open] > .faq-question { color: var(--text); }
 
   .hero-title { letter-spacing: -0.015em; }
   .hero-cta-buttons { gap: var(--s3); }
-  .feature-section { padding: var(--s20) 0; }
+  .feature-section { padding: var(--s10) 0; }
   .feature-grid    { grid-template-columns: repeat(2, 1fr); }
   .site-footer     { padding-top: var(--s12); }
   .footer-inner    { gap: var(--s10); }
