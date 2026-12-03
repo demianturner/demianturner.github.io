@@ -7,3 +7,43 @@ posthog.init('phc_y5SP8m8ezxQ4UDiAGYA9XAYdAXVr2gGi9dc35f2QYxS8', {
   defaults: '2026-08-30',
   person_profiles: 'identified_only', // or 'always' to create profiles for anonymous users as well
 });
+
+// Custom events. Listeners sit on the document, so they cover every page that
+// loads this file and links/FAQs added later.
+
+// App Store link clicks -> `app_store_click` with the app's App Store slug.
+document.addEventListener('click', function (e) {
+  var link = e.target.closest && e.target.closest('a[href*="apps.apple.com"]');
+  if (!link) return;
+  var match = link.href.match(/\/app\/([^/?#]+)/);
+  posthog.capture('app_store_click', {
+    app: match ? match[1] : null,
+    link_url: link.href,
+    link_text: (link.textContent.trim() || (link.querySelector('img[alt]') || {}).alt || '').trim().slice(0, 100),
+  });
+});
+
+// FAQ opens -> `faq_opened` with the question text.
+function captureFaqOpened(question) {
+  posthog.capture('faq_opened', { question: question.trim().replace(/\s+/g, ' ').slice(0, 200) });
+}
+
+// MinkNote: <details class="faq-item"><summary>. `toggle` doesn't bubble, so listen in the capture phase.
+document.addEventListener('toggle', function (e) {
+  var item = e.target;
+  if (!item.matches || !item.matches('details.faq-item') || !item.open) return;
+  var summary = item.querySelector('summary');
+  if (summary) captureFaqOpened(summary.textContent);
+}, true);
+
+// WhichBin: <button class="faq-question"> toggling a hidden .faq-answer. The page's own
+// handler runs first, so a visible answer here means the question was just opened.
+document.addEventListener('click', function (e) {
+  var button = e.target.closest && e.target.closest('button.faq-question');
+  if (!button) return;
+  var answer = button.parentElement && button.parentElement.querySelector('.faq-answer');
+  if (answer && !answer.classList.contains('hidden')) {
+    var label = button.querySelector('span');
+    captureFaqOpened((label || button).textContent);
+  }
+});
