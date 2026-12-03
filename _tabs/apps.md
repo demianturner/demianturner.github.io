@@ -9,7 +9,7 @@ order: 1
 | --- | --- | --- | --- |
 | [![MinkNote app icon][image-8]{: w="175" h="175" }][5] | [![JustJam app icon][image-9]{: w="115" h="115" }][6] | [![Which Bin app icon][image-3]{: w="175" h="175" }][3] | [![Kids Birthdays app icon][image-7]{: w="175" h="175" }][4] |
 | Productivity | Music | Utilities | Lifestyle |
-| Platform: macOS | Platform: macOS | Platform: iOS | Platform: iOS |
+| Platform: macOS, iOS, iPadOS | Platform: macOS | Platform: iOS | Platform: iOS |
 | Release: Jul 22, 2026 | Release: TBD | Release: Jul 15, 2025 | Release: Sep 14, 2020 |
 
 | Crypto Calculator | Pollution Monitor | Doris | Read Later |
