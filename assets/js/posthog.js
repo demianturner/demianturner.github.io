@@ -8,6 +8,14 @@ posthog.init('phc_y5SP8m8ezxQ4UDiAGYA9XAYdAXVr2gGi9dc35f2QYxS8', {
   person_profiles: 'identified_only', // or 'always' to create profiles for anonymous users as well
 });
 
+// Exclude your own browsers: visit any page with ?posthog=off once per browser/device
+// (saved in that browser's storage until site data is cleared). ?posthog=on undoes it.
+(function () {
+  var setting = new URLSearchParams(location.search).get('posthog');
+  if (setting === 'off') posthog.opt_out_capturing();
+  if (setting === 'on') posthog.opt_in_capturing();
+})();
+
 // Custom events. Listeners sit on the document, so they cover every page that
 // loads this file and links/FAQs added later.
 
