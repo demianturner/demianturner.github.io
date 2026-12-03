@@ -125,22 +125,36 @@
   justify-content: center;
 }
 .plan-price {
+  --price-size: clamp(var(--t-4xl), 5vw, var(--t-5xl));
   display: flex;
   align-items: baseline;
   gap: var(--s2);
 }
+/* "$" and cents are half the size of the main figure and top-aligned with it.
+   --price-size drives all three; the small top offset lines the small glyphs
+   up with the cap height of the large digits. */
 .plan-price .currency {
-  font-size: clamp(var(--t-3xl), 4vw, var(--t-4xl));
+  font-size: calc(var(--price-size) / 2);
   font-weight: 800;
   color: var(--text-muted);
   line-height: 1;
-  align-self: center;
+  align-self: flex-start;
+  margin-top: calc(var(--price-size) * 0.1);
+  margin-right: calc(var(--s2) * -0.5);
 }
 .plan-price .amount {
-  font-size: clamp(var(--t-4xl), 5vw, var(--t-5xl));
+  font-size: var(--price-size);
   font-weight: 800;
   letter-spacing: -0.03em;
   line-height: 1;
+}
+.plan-price .cents {
+  font-size: 0.5em;
+  letter-spacing: -0.02em;
+  vertical-align: top;
+  position: relative;
+  top: 0.2em;
+  margin-left: 0.06em;
 }
 .plan-price .period {
   font-size: var(--t-sm);
