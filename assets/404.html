@@ -1,0 +1,24 @@
+---
+layout: page
+title: "404: Page not found"
+permalink: /404.html
+---
+
+{% comment %}
+  Overrides the Chirpy theme's 404 page to add redirects for old URLs that
+  can't have a redirect page of their own (e.g. .php files, which GitHub Pages
+  would serve as downloads). Add more entries to the map as needed.
+{% endcomment %}
+<script>
+  (function () {
+    var redirects = {
+      '/projects/favourites.php': '/apps/'
+    };
+    var target = redirects[location.pathname];
+    if (target) location.replace(target);
+  })();
+</script>
+
+{% include lang.html %}
+
+<p class="lead">{{ site.data.locales[lang].not_found.statement }}</p>
