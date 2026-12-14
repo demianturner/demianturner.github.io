@@ -13,7 +13,7 @@ generated: true
 * **Rich text and Markdown**: Switch between visual editing and Markdown on Mac; edit notes with rich text on iPhone and iPad.
 * **Formatting**: Use headings, lists, checklists, tables, quotes, code and a formatting toolbar on Mac.
 * **Links**: Add web links or link notes within a project. Note links continue to work when the destination is moved or renamed.
-* **Media**: Add images by dragging or pasting on Mac. Preview YouTube and Reddit videos using shortcodes.
+* **Media**: Add images by dragging or pasting on Mac, and click an image to preview it at full size. Preview YouTube and Reddit videos using shortcodes.
 * **Writing tools**: Use Apple Writing Tools, editor text zoom and a comfortable writing area on Mac.
 * **Saving**: Choose automatic or manual saving on Mac; mobile edits save automatically.
 

@@ -13,29 +13,6 @@ generated: true
 MinkNote is designed to work well with its defaults, but you can change how it looks, how your notes are saved, and how the editor behaves.
 
 Open **MinkNote → Settings** or press `⌘,` to get started.
-![](/apps/minknote/docs/images/customising-minknote/CleanShot_2026-09-29_at_12.43.37%402x.png)
-
-## Project
-
-A MinkNote project is simply a folder containing your journals, notes, and images.
-
-### Current Project
-
-Settings shows the location of your current project.
-
-From here you can:
-
-* **Copy** its full path
-* **Open in Finder** to see the files directly
-* **Switch Project...** to open a different collection of notes
-
-Switching projects doesn't move, copy, or change your files. It simply tells MinkNote which folder you want to work with.
-
-### Getting Started Notes
-
-Use **Show Sample Notes** to show or hide the Getting Started journal.
-
-You can remove these notes once you're familiar with MinkNote and bring them back later if you need them.
 
 ## Files
 
@@ -50,7 +27,7 @@ Turn it off if you prefer to decide when changes are saved. You can then save th
 MinkNote uses frontmatter to store information about a note.
 
 You normally don't need to see it. Enable **Hide Frontmatter** for a cleaner editing experience, or turn it off when you want to inspect or edit the metadata directly.
-![](/apps/minknote/docs/images/customising-minknote/CleanShot_2026-09-29_at_12.45.13%402x.png)
+![](/apps/minknote/docs/images/customising-minknote/CleanShot_2026-12-14_at_17.25.16.png)
 
 ### Image Attachment Folders
 
@@ -73,7 +50,7 @@ You can instead choose `.markdown` or `.txt` if that works better with other app
 Choose **System**, **Light**, or **Dark** appearance.
 
 **System** follows your device's current appearance automatically.
-![](/apps/minknote/docs/images/customising-minknote/CleanShot_2026-09-29_at_12.46.18%402x.png)
+![](/apps/minknote/docs/images/customising-minknote/CleanShot_2026-12-14_at_17.26.22.png)
 
 ### Text Size
 
@@ -141,3 +118,4 @@ Rebuilding indexes doesn't modify your notes or other project files.
 ### Debug Window
 
 The Debug Window is a developer tool to help monitor MinkNote's performance.
+![](/apps/minknote/docs/images/customising-minknote/CleanShot_2026-12-14_at_17.28.07.png)

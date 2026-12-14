@@ -20,4 +20,4 @@ Choose Icon Only:
 
 View only your note with `⌘1 `. `⌘2 ` and `⌘3 ` turn on the Note List and Sidebar, respectively.
 
-![](/apps/minknote/docs/images/customising-minknote/CleanShot_2025-12-30_at_11.09.53%402x.png)
+![](/apps/minknote/docs/images/customising-minknote/CleanShot_2026-12-14_at_17.21.59.png)

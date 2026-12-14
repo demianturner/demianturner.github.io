@@ -75,3 +75,12 @@ No trackpad.
 No hunting for focus.
 
 MinkNote treats navigation as part of writing, not separate from it. Unlike many note apps, you can move between journals, notes, and the editor entirely from the keyboard.
+
+## Full List of Keyboard Shortcuts
+
+See [here](/apps/minknote/docs/reference/keyboard-shortcuts/)
+
+## Shortcuts Pane
+
+Always available from the main toolbar or with `⌘⇧K`:
+![](/apps/minknote/docs/images/finding-notes/CleanShot_2026-12-14_at_17.33.45.png)

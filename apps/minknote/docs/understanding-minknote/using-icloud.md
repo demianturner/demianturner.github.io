@@ -58,6 +58,19 @@ On Mac, MinkNote waits for a cloud note’s current contents before letting you 
 
 After saving on your Mac, allow time for iCloud to upload your changes before opening the note on another device. If a note changes elsewhere while you have unsaved edits on Mac, MinkNote lets you review the change. See [Changes made outside MinkNote](/apps/minknote/docs/understanding-minknote/handling-external-changes/).
 
+## Keep your project downloaded
+
+To save space, your Mac, iPhone and iPad can remove the contents of iCloud files you haven’t used recently and download them again when you open them. MinkNote works either way: it counts, tags and links notes that are on the device, and adds the others as they download. But opening a removed note means waiting for it, and you can’t open it while offline.
+
+For the fastest experience and offline access, keep your project folder downloaded on each device:
+
+* **On Mac:** in Finder, open **iCloud Drive > MinkNote**, Control-click your project folder, then choose **Keep Downloaded**.
+* **On iPhone and iPad:** in the Files app, open **iCloud Drive > MinkNote**, touch and hold your project folder, then choose **Keep Downloaded**.
+
+On Mac you can instead turn off **Optimise Mac Storage** in **System Settings > [your name] > iCloud > Drive**. This keeps all of iCloud Drive on your Mac, not just your MinkNote projects, so it uses more disk space.
+
+Each device keeps its own note index, which MinkNote builds the first time you open a project there. On a large project this can take a moment, and longer if notes still need to download.
+
 ## If a project or note hasn’t appeared
 
 MinkNote checks for new files automatically. If something is still missing:

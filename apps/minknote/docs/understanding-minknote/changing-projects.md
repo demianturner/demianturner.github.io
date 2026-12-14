@@ -14,14 +14,22 @@ A project is simply a folder on your Mac or in iCloud. Switch between projects a
 
 ## How to Switch Projects
 
-* Open **Settings** and navigate to the **Projects** tab
-* Click the **Switch Project** button
+Click the project button in the bottom-left corner of the sidebar. It shows the name of the project you’re in.
 
-![](/apps/minknote/docs/images/understanding-minknote/CleanShot_2026-09-17_at_12.17.02%402x.png)
+* Choose a recent project from the list. A house marks your default project and a cloud marks projects in iCloud.
+* To see every project or add a new one, choose **Manage Projects…**
 
-* Choose from your recently opened projects, or click **Browse** to select a new folder
+![](/apps/minknote/docs/images/understanding-minknote/CleanShot_2026-12-14_at_17.42.42.png)
 
-![](/apps/minknote/docs/images/understanding-minknote/CleanShot_2026-09-17_at_12.19.41%402x.png)
+You can also open **Manage Projects** by pressing **Shift-Command-P**, or by choosing **MinkNote > Manage Projects…** from the menu bar.
+
+In Manage Projects, you can:
+
+* Search for a project, then click it to switch
+* Click **Create** to start a new project in a fresh folder
+* Click **Browse** to open an existing folder of Markdown files as a project
+
+![](/apps/minknote/docs/images/understanding-minknote/CleanShot_2026-12-14_at_17.38.52.png)
 
 ## What Gets Preserved?
 

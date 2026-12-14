@@ -18,7 +18,7 @@ You can also toggle the toolbar using the **⌘⇧Y** keyboard shortcut.
 
 ## Available Formatting Options
 
-![](/apps/minknote/docs/images/editing-and-formatting/CleanShot_2026-02-04_at_17.09.43%402x.png)
+![](/apps/minknote/docs/images/editing-and-formatting/CleanShot_2026-12-14_at_17.31.41.png)
 
 The formatting toolbar provides comprehensive Markdown editing capabilities:
 

@@ -14,6 +14,10 @@ On Mac, you can drag and drop images directly into a note from your Desktop or a
 
 Images appear inline in the editor and are stored automatically alongside the note in a folder generated for you. You don't need to manage image files manually.
 
+### Previewing Images
+
+On Mac, click an image in the editor to see it at full size in Quick Look, the same preview window macOS uses elsewhere. Close the preview to return to your note. Previewing never changes the note or the image file.
+
 ## Notes
 
 Notes can be moved freely between journals and folders.

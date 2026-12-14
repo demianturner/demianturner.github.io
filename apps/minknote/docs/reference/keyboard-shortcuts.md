@@ -13,6 +13,7 @@ Keyboard shortcuts are currently available on Mac only.
 * **File Menu:**
     * `⌘⇧N` - Create new journal
     * `⌘N` - Create new note
+    * `⌘⇧T` - Go to today's note (the earliest note created today with "Use timestamp"). If there isn't one yet, opens New Note with "Use timestamp" selected
 * **Search:**
     * `⌘⇧F` - Search all notes in current project
     * `⌘F` - Find in current note
