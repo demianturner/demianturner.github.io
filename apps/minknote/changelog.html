@@ -61,7 +61,7 @@
     /* ── Two-column layout ── */
     .cl-layout {
       display: grid;
-      grid-template-columns: 1fr 240px;
+      grid-template-columns: minmax(0, 1fr) 280px;
       gap: var(--s8);
       align-items: start;
     }
@@ -260,6 +260,7 @@
       justify-content: space-between;
       align-items: baseline;
       gap: var(--s2);
+      white-space: nowrap;
       padding: 6px var(--s2);
       border-radius: var(--r-sm);
       font-size: var(--t-sm);
