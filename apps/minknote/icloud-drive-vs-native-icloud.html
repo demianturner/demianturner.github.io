@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iCloud Drive vs Native iCloud Integration — MinkNote</title>
+  <meta name="description" content="Why MinkNote's native iCloud integration goes further than keeping notes in an iCloud Drive folder: automatic project discovery, on-demand loading, sync status and safe handling of changes from other devices." />
+  <meta name="keywords" content="native iCloud sync, iCloud Drive, Markdown notes app, Mac notes app, iPhone notes app, iPad notes app, local-first notes" />
+  <link rel="canonical" href="https://muse23.com/apps/minknote/icloud-drive-vs-native-icloud.html" />
+  <meta property="og:title" content="iCloud Drive vs Native iCloud Integration — MinkNote" />
+  <meta property="og:description" content="Why MinkNote's native iCloud integration goes further than keeping notes in an iCloud Drive folder." />
+  <meta property="og:url" content="https://muse23.com/apps/minknote/icloud-drive-vs-native-icloud.html" />
+  <meta property="og:image" content="https://muse23.com/apps/minknote/features/screenshots/works-with-cloud.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="MinkNote" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="iCloud Drive vs Native iCloud Integration — MinkNote" />
+  <meta name="twitter:description" content="Why MinkNote's native iCloud integration goes further than keeping notes in an iCloud Drive folder." />
+  <meta name="twitter:image" content="https://muse23.com/apps/minknote/features/screenshots/works-with-cloud.png" />
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css?v=20261202" />
+  <link rel="stylesheet" href="assets/css/generic.css?v=20261214" />
+  <script src="/assets/js/posthog.js?v=20261203"></script>
+  <script src="assets/js/partials.js?v=20261202"></script>
+</head>
+<body>
+
+  <mn-nav></mn-nav>
+
+  <!-- ════════════════════════════════════════════
+       PAGE HEADER
+  ════════════════════════════════════════════════ -->
+  <header class="page-header privacy-header">
+    <div class="container">
+      <span class="eyebrow">iCloud</span>
+      <h1>iCloud Drive vs Native iCloud Integration</h1>
+      <p class="privacy-updated">Last reviewed: December 2026</p>
+    </div>
+  </header>
+
+  <!-- ════════════════════════════════════════════
+       BODY
+  ════════════════════════════════════════════════ -->
+  <main class="privacy-body container">
+
+    <!-- Summary box -->
+    <div class="privacy-summary">
+      <h2>The short version</h2>
+      <ul>
+        <li>Any app can save files into an iCloud Drive folder. Apple syncs them, but the app has no idea that it&rsquo;s happening.</li>
+        <li>MinkNote goes further. It has its own iCloud folder and takes part in the sync, so it knows which notes have arrived, which are still downloading, and when another device has changed something.</li>
+        <li>Your notes are still plain Markdown files in your own iCloud account, not records in a proprietary database.</li>
+        <li>Native iCloud projects are part of MinkNote Pro.</li>
+      </ul>
+    </div>
+
+    <!-- 1 -->
+    <h2>Same Apple sync, very different app</h2>
+    <p>
+      When MinkNote first launched, we suggested a simple approach: put your project in
+      iCloud Drive and let Apple sync it. That still works, and it&rsquo;s how many apps
+      &ldquo;support iCloud&rdquo; today. Since then, MinkNote has gained a full native
+      iCloud integration built on Apple&rsquo;s iCloud Documents technology.
+    </p>
+    <p>
+      Both approaches use the same Apple sync engine, so the difference isn&rsquo;t where
+      your files go. <strong>The difference is how much the app understands about what&rsquo;s
+      happening to them.</strong> We use two names for the two approaches:
+    </p>
+    <ul>
+      <li>
+        <strong>iCloud Drive folder compatibility</strong>
+        <span>The app reads and writes files in a folder that happens to be in iCloud Drive. Apple moves the files in the background, and the app isn&rsquo;t aware of it.</span>
+      </li>
+      <li>
+        <strong>Native iCloud integration</strong>
+        <span>The app has its own iCloud container and takes part in the sync: it finds your projects, downloads what you open, shows what&rsquo;s still on its way, and handles changes from your other devices.</span>
+      </li>
+    </ul>
+
+    <hr />
+
+    <!-- 2 -->
+    <h2>Side by side</h2>
+    <p>
+      Here&rsquo;s how a typical app working with an iCloud Drive folder compares with
+      MinkNote&rsquo;s native integration.
+    </p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">&nbsp;</th>
+            <th scope="col">iCloud Drive folder</th>
+            <th scope="col">MinkNote native iCloud</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Sync engine</th><td>Apple</td><td class="is-native">Apple</td></tr>
+          <tr><th scope="row">Where your notes live</th><td>A folder you pick in iCloud Drive</td><td class="is-native">MinkNote&rsquo;s own iCloud folder in your iCloud account</td></tr>
+          <tr><th scope="row">File format</th><td>Plain Markdown</td><td class="is-native">Plain Markdown</td></tr>
+          <tr><th scope="row">Setting up</th><td>Choose the folder by hand on each device</td><td class="is-native">Choose <em>Move to iCloud</em> once on your Mac</td></tr>
+          <tr><th scope="row">Finding projects on other devices</th><td>Manual</td><td class="is-native">Automatic: projects appear under iCloud on Mac, iPhone and iPad</td></tr>
+          <tr><th scope="row">Notes that haven&rsquo;t downloaded yet</th><td>Usually invisible to the app</td><td class="is-native">Listed straight away and loaded when you open them</td></tr>
+          <tr><th scope="row">Sync progress</th><td>Hidden inside the app</td><td class="is-native">Loading indicators, plus Refresh and Retry for items that are slow to arrive</td></tr>
+          <tr><th scope="row">Editing a note that&rsquo;s out of date</th><td>Possible, which can lead to conflicts</td><td class="is-native">On Mac, MinkNote waits for the current version before you can edit</td></tr>
+          <tr><th scope="row">Changes from another device while you&rsquo;re editing</th><td>Often replaced silently, or left as a duplicate file</td><td class="is-native">You review the change, and nothing is replaced without your say</td></tr>
+          <tr><th scope="row">iCloud unavailable</th><td>Usually no warning</td><td class="is-native">MinkNote tells you and offers Retry</td></tr>
+          <tr><th scope="row">Interrupted moves</th><td>Not applicable</td><td class="is-native">Recovery picks up where the move left off without moving files twice</td></tr>
+          <tr><th scope="row">Other cloud services</th><td>Works with Dropbox and other synced folders too</td><td class="is-native">iCloud only</td></tr>
+          <tr><th scope="row">Effort to build and test</th><td>Low</td><td class="is-native">High</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <hr />
+
+    <!-- 3 -->
+    <h2>How the two approaches work</h2>
+
+    <h3>iCloud Drive folder compatibility</h3>
+    <p>
+      The app only sees a folder. Everything to do with iCloud happens underneath it,
+      out of the app&rsquo;s sight.
+    </p>
+<pre class="diagram">App
+  ↓  ordinary file reads and writes
+Folder you chose in iCloud Drive
+  ↓
+Apple&rsquo;s sync service
+  ↓
+iCloud</pre>
+
+    <h3>Native iCloud integration</h3>
+    <p>
+      MinkNote talks to iCloud directly, so it can react as files arrive, change or
+      fail to download.
+    </p>
+<pre class="diagram">MinkNote
+  ↕  iCloud-aware file handling
+  ├── finding projects and notes
+  ├── coordinated reading and writing
+  ├── on-demand downloads
+  ├── sync status
+  ├── changes from other devices
+  └── iCloud account availability
+  ↕
+MinkNote&rsquo;s own iCloud folder
+  ↕
+Apple&rsquo;s sync service
+  ↕
+iCloud</pre>
+
+    <hr />
+
+    <!-- 4 -->
+    <h2>Why native integration is so much more work</h2>
+    <p>
+      Getting files into iCloud is the easy part, because Apple provides that. The hard
+      part is making the app behave correctly at every stage of a synced file&rsquo;s
+      life: before it has downloaded, while it&rsquo;s uploading, when another device
+      changes it, and when iCloud isn&rsquo;t available.
+    </p>
+    <p>
+      For technical readers, these are the main Apple technologies involved:
+    </p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Apple API</th>
+            <th scope="col">What it&rsquo;s for</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><code>FileManager.url(forUbiquityContainerIdentifier:)</code></td><td>Finding the app&rsquo;s iCloud container</td></tr>
+          <tr><td><code>FileManager.setUbiquitous(_:itemAt:destinationURL:)</code></td><td>Moving items into or out of iCloud</td></tr>
+          <tr><td><code>NSMetadataQuery</code></td><td>Discovering cloud documents and watching their status</td></tr>
+          <tr><td><code>NSFileCoordinator</code></td><td>Reading and writing safely while iCloud also uses the file</td></tr>
+          <tr><td><code>NSFilePresenter</code></td><td>Being told when a file changes elsewhere</td></tr>
+          <tr><td><code>NSFileVersion</code></td><td>Document versions and conflicts</td></tr>
+          <tr><td><code>URLResourceValues</code></td><td>Upload, download and availability status</td></tr>
+          <tr><td><code>startDownloadingUbiquitousItem(at:)</code></td><td>Downloading a file on request</td></tr>
+          <tr><td><code>ubiquityIdentityToken</code></td><td>Checking whether iCloud is signed in and available</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>
+      Each of these brings its own timing problems and edge cases. A notes app makes this
+      harder still, because it manages whole folder trees rather than single documents.
+      The sidebar, search, the note you have open and the files on disk all have to stay
+      consistent while changes arrive from your other devices.
+    </p>
+
+    <hr />
+
+    <!-- 5 -->
+    <h2>Three levels of iCloud support</h2>
+    <p>
+      It helps to think of iCloud support in three levels:
+    </p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Level</th>
+            <th scope="col">What the app does</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">1. Cloud-compatible</th><td>Files can be kept in a folder that a cloud service syncs.</td></tr>
+          <tr><th scope="row">2. Cloud-aware</th><td>The app understands whether files are available and notices outside changes.</td></tr>
+          <tr><th scope="row">3. Native iCloud integration</th><td class="is-native">The app has its own container, finds projects automatically and manages sync itself.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>
+      MinkNote started at level 1 and now offers level 3. The container on its own
+      isn&rsquo;t what makes the difference: it&rsquo;s the app knowing and handling
+      what happens to your files as they sync.
+    </p>
+
+    <hr />
+
+    <!-- 6 -->
+    <h2>Which one should you use?</h2>
+    <p>
+      <strong>If you want your notes on your Mac, iPhone and iPad, use native iCloud
+      projects.</strong> On your Mac, open the project switcher, choose
+      <em>Move to iCloud</em>, and the project appears on your other devices. Projects
+      already elsewhere in iCloud Drive can be moved the same way. The
+      <a href="docs/understanding-minknote/using-icloud/">Using iCloud guide</a> walks
+      through it step by step.
+    </p>
+    <p>
+      Keeping a project in an ordinary synced folder, such as Dropbox or a folder in iCloud
+      Drive, still works. It&rsquo;s a good fit if you use a cloud service other than
+      iCloud. You just won&rsquo;t get the native features above.
+    </p>
+    <p>
+      Either way, your notes stay plain Markdown files that you own. You get native Apple
+      cloud integration without giving up file ownership or the freedom to open your notes
+      in other apps.
+    </p>
+
+    <hr />
+
+    <!-- 7 -->
+    <h2>Further reading from Apple</h2>
+    <ul>
+      <li><a href="https://developer.apple.com/documentation/xcode/configuring-icloud-services">Configuring iCloud services</a></li>
+      <li><a href="https://developer.apple.com/documentation/uikit/synchronizing-documents-in-the-icloud-environment">Synchronizing documents in the iCloud environment</a></li>
+      <li><a href="https://developer.apple.com/library/archive/documentation/General/Conceptual/iCloudDesignGuide/Chapters/DesigningForDocumentsIniCloud.html">Designing for Documents in iCloud</a></li>
+      <li><a href="https://developer.apple.com/library/archive/documentation/FileManagement/Conceptual/FileSystemProgrammingGuide/iCloud/iCloud.html">iCloud File Management</a></li>
+    </ul>
+
+  </main>
+
+  <mn-footer></mn-footer>
+
+  <script src="assets/js/main.js?v=20261202"></script>
+
+</body>
+</html>

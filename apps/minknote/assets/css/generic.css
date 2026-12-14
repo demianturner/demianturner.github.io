@@ -176,3 +176,73 @@
 .privacy-contact a:hover {
   opacity: 0.8;
 }
+
+/* ── Tables (scroll sideways on narrow screens) ── */
+.privacy-body .table-wrap {
+  overflow-x: auto;
+  margin: var(--s6) 0 var(--s8);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+}
+
+.privacy-body table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--t-sm);
+  line-height: 1.5;
+}
+
+.privacy-body th,
+.privacy-body td {
+  padding: var(--s3) var(--s4);
+  text-align: left;
+  vertical-align: top;
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+}
+
+.privacy-body thead th {
+  border-top: none;
+  background: var(--surface-2);
+  color: var(--text);
+  font-weight: 700;
+}
+
+.privacy-body tbody th {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.privacy-body td.is-native {
+  color: var(--text);
+}
+
+.privacy-body code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.9em;
+  background: var(--surface-2);
+  border-radius: 4px;
+  padding: 1px 5px;
+}
+
+/* ── Architecture diagrams ── */
+.privacy-body .diagram {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: var(--t-sm);
+  line-height: 1.6;
+  color: var(--text-muted);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: var(--s5) var(--s6);
+  margin: var(--s4) 0 var(--s8);
+  overflow-x: auto;
+}
+
+.privacy-body h3 {
+  font-family: var(--font-body);
+  font-size: var(--t-base);
+  font-weight: 700;
+  color: var(--text);
+  margin: var(--s8) 0 var(--s2);
+}
