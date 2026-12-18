@@ -315,6 +315,16 @@
   line-height: 1;
   font-weight: 800;
 }
+.compare-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--border-hi);
+  text-underline-offset: 3px;
+}
+.compare-link:hover {
+  color: var(--accent);
+  text-decoration-color: currentColor;
+}
 .dash-icon {
   display: inline-block;
   width: 18px;
