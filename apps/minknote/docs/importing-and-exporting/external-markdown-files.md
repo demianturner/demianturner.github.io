@@ -41,6 +41,19 @@ If you need to view or manually edit the Frontmatter:
 
 This allows you to see and edit the metadata block at the top of your notes.
 
+## Using the Toolbar Button
+
+If you work with many imported Markdown files, you can add a Frontmatter button to the main toolbar. To learn how to customise the toolbar, see [Minimal Interface](/apps/minknote/docs/customising-minknote/minimal-interface/).
+
+The button changes depending on the selected note:
+
+* **Add Frontmatter** appears when the note has no Frontmatter. Click it to add Frontmatter, which is then shown.
+* **Show Frontmatter** or **Hide Frontmatter** appears when the note already has Frontmatter. Click it to show or hide it.
+* The button is dimmed when no note is selected, or when the note has no Frontmatter and can't be edited.
+
+The note list's context menu offers the same options.
+![](/apps/minknote/docs/images/importing-and-exporting/CleanShot_2026-12-19_at_07.46.29.png)
+
 ## Why Tags And Favourites Depend On It
 
 MinkNote stores tags in Frontmatter. Because of that:
