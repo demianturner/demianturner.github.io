@@ -185,8 +185,27 @@
       }
     }));
 
+    // A page can put static badge markup inside <mn-footer> (a .footer-badges div) so
+    // crawlers that don't run JavaScript, such as link-exchange verifiers, can see it.
+    // That markup then replaces the default badges below.
     customElements.define('mn-footer', /** @type {any} */ (class extends HTMLElement {
-      connectedCallback() { replaceWith(this, FOOTER_HTML); }
+      connectedCallback() {
+        var el = this;
+        function render() {
+          var badges = el.querySelector('.footer-badges');
+          var html = FOOTER_HTML;
+          if (badges) {
+            html = html.replace(/<div class="footer-badges">[\s\S]*?<\/a>\s*<\/div>/, badges.outerHTML);
+          }
+          replaceWith(el, html);
+        }
+        // Children aren't parsed yet when the element connects during page load.
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', render, { once: true });
+        } else {
+          render();
+        }
+      }
     }));
   }
 
